@@ -1,2 +1,3 @@
 # my-demo
-This is my home practise
+This is my home practice
+Author- Rafi
